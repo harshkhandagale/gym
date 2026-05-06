@@ -1,0 +1,9 @@
+Drop your "Infinite Fitness" logo here as ` logo.png`.
+
+The site already references `/ logo.png` from:
+  - index.html (favicon)
+  - src/components/Navbar.jsx
+  - src/components/Footer.jsx
+  - src/assets/images.js
+
+After saving the logo as `public/ logo.png`, you can delete this file.
